@@ -1,0 +1,53 @@
+{
+  "project": "ppt-to-ebook-converter",
+  "extraction_metrics": {
+    "total_decks_processed": 4,
+    "total_slides_extracted": 238,
+    "total_slide_images_referenced": 140,
+    "total_media_assets_cataloged": 277,
+    "total_speaker_notes_extracted": 7,
+    "decks": [
+      {
+        "deck_id": "Deck_01_Stress_Part_1",
+        "slides": 33,
+        "images_referenced": 68,
+        "speaker_notes": 4
+      },
+      {
+        "deck_id": "Deck_02_Stress_Part_2",
+        "slides": 41,
+        "images_referenced": 39,
+        "speaker_notes": 2
+      },
+      {
+        "deck_id": "Deck_03_Coping_Part_1",
+        "slides": 86,
+        "images_referenced": 18,
+        "speaker_notes": 1
+      },
+      {
+        "deck_id": "Deck_04_Coping_Part_2",
+        "slides": 78,
+        "images_referenced": 15,
+        "speaker_notes": 0
+      }
+    ]
+  },
+  "docx_generation_outputs": {
+    "modular_textbook": {
+      "chapters": 6,
+      "back_matter_sections": 2,
+      "paragraphs": 418,
+      "tables": 15,
+      "sections": 1,
+      "file_size_mb": 16.1
+    },
+    "wiley_style_edition": {
+      "paragraphs": 227,
+      "tables": 30,
+      "sections": 1,
+      "styles_defined": 164,
+      "file_size_mb": 10.25
+    }
+  }
+}

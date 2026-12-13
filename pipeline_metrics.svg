@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440">
+  <rect width="1200" height="440" rx="14" fill="#FBF7EE" stroke="#18181B" stroke-width="3"/>
+  <text x="44" y="46" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#1B365D">Observed Pipeline Metrics (4 Course Decks → 2 DOCX Editions)</text>
+  <line x1="44" y1="60" x2="720" y2="60" stroke="#C29B38" stroke-width="3"/>
+
+  <!-- Left Chart: Slides & Images per Deck -->
+  <g transform="translate(44, 88)">
+    <rect x="4" y="4" width="540" height="310" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="540" height="310" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2.5"/>
+    <text x="20" y="34" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#1B365D">Extracted Slides vs. Referenced Images per Deck</text>
+
+    <!-- Legend -->
+    <rect x="330" y="20" width="14" height="14" fill="#1B365D"/>
+    <text x="350" y="32" font-family="system-ui, sans-serif" font-size="12" fill="#2D3748">Slides (238)</text>
+    <rect x="435" y="20" width="14" height="14" fill="#C29B38"/>
+    <text x="455" y="32" font-family="system-ui, sans-serif" font-size="12" fill="#2D3748">Images (140)</text>
+
+    <!-- Bars (Max = 86 -> scale 3.6 px/unit) -->
+    <!-- Deck 1: 33 slides, 68 images -->
+    <text x="20" y="88" font-family="monospace" font-size="12" fill="#2D3748">Deck 1 (Stress P1)</text>
+    <rect x="175" y="70" width="119" height="14" rx="3" fill="#1B365D"/>
+    <text x="302" y="82" font-family="monospace" font-size="11" fill="#1B365D">33</text>
+    <rect x="175" y="88" width="245" height="14" rx="3" fill="#C29B38"/>
+    <text x="428" y="100" font-family="monospace" font-size="11" fill="#C05621">68</text>
+
+    <!-- Deck 2: 41 slides, 39 images -->
+    <text x="20" y="150" font-family="monospace" font-size="12" fill="#2D3748">Deck 2 (Stress P2)</text>
+    <rect x="175" y="132" width="148" height="14" rx="3" fill="#1B365D"/>
+    <text x="331" y="144" font-family="monospace" font-size="11" fill="#1B365D">41</text>
+    <rect x="175" y="150" width="140" height="14" rx="3" fill="#C29B38"/>
+    <text x="323" y="162" font-family="monospace" font-size="11" fill="#C05621">39</text>
+
+    <!-- Deck 3: 86 slides, 18 images -->
+    <text x="20" y="212" font-family="monospace" font-size="12" fill="#2D3748">Deck 3 (Coping P1)</text>
+    <rect x="175" y="194" width="310" height="14" rx="3" fill="#1B365D"/>
+    <text x="493" y="206" font-family="monospace" font-size="11" fill="#1B365D">86</text>
+    <rect x="175" y="212" width="65" height="14" rx="3" fill="#C29B38"/>
+    <text x="248" y="224" font-family="monospace" font-size="11" fill="#C05621">18</text>
+
+    <!-- Deck 4: 78 slides, 15 images -->
+    <text x="20" y="274" font-family="monospace" font-size="12" fill="#2D3748">Deck 4 (Coping P2)</text>
+    <rect x="175" y="256" width="281" height="14" rx="3" fill="#1B365D"/>
+    <text x="464" y="268" font-family="monospace" font-size="11" fill="#1B365D">78</text>
+    <rect x="175" y="274" width="54" height="14" rx="3" fill="#C29B38"/>
+    <text x="237" y="286" font-family="monospace" font-size="11" fill="#C05621">15</text>
+  </g>
+
+  <!-- Right Panel: DOCX Output Comparison -->
+  <g transform="translate(616, 88)">
+    <rect x="4" y="4" width="540" height="310" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="540" height="310" rx="10" fill="#FFFFFF" stroke="#18181B" stroke-width="2.5"/>
+    <text x="20" y="34" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#1B365D">Generated Academic DOCX Editions</text>
+
+    <!-- Edition 1 -->
+    <rect x="20" y="58" width="240" height="225" rx="8" fill="#F0F4F8" stroke="#1B365D" stroke-width="2"/>
+    <text x="36" y="88" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#1B365D">Modular Textbook</text>
+    <text x="36" y="114" font-family="monospace" font-size="13" fill="#2D3748">Size:       16.10 MB</text>
+    <text x="36" y="142" font-family="monospace" font-size="13" fill="#2D3748">Chapters:   6 + Back Matter</text>
+    <text x="36" y="170" font-family="monospace" font-size="13" fill="#2D3748">Paragraphs: 418</text>
+    <text x="36" y="198" font-family="monospace" font-size="13" fill="#2D3748">Tables:     15 (Callouts)</text>
+    <text x="36" y="226" font-family="monospace" font-size="13" fill="#2D3748">Font:       Georgia 10.5pt</text>
+    <text x="36" y="254" font-family="monospace" font-size="13" fill="#276749">PIL Filter: ≥120x80 px</text>
+
+    <!-- Edition 2 -->
+    <rect x="280" y="58" width="240" height="225" rx="8" fill="#FFF9E6" stroke="#C05621" stroke-width="2"/>
+    <text x="296" y="88" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#C05621">Wiley-Style Edition</text>
+    <text x="296" y="114" font-family="monospace" font-size="13" fill="#2D3748">Size:       10.25 MB</text>
+    <text x="296" y="142" font-family="monospace" font-size="13" fill="#2D3748">Styles:     164 Defined</text>
+    <text x="296" y="170" font-family="monospace" font-size="13" fill="#2D3748">Paragraphs: 227</text>
+    <text x="296" y="198" font-family="monospace" font-size="13" fill="#2D3748">Tables:     30 (Structured)</text>
+    <text x="296" y="226" font-family="monospace" font-size="13" fill="#2D3748">Sections:   1</text>
+    <text x="296" y="254" font-family="monospace" font-size="13" fill="#5B2C6F">Media Pool: 277 Cataloged</text>
+  </g>
+</svg>
