@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <rect width="1200" height="520" rx="14" fill="#FBF7EE" stroke="#18181B" stroke-width="3"/>
+  <text x="44" y="48" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#1B365D">End-to-End 4-Stage PPT-to-Ebook Architecture</text>
+  <line x1="44" y1="62" x2="540" y2="62" stroke="#C29B38" stroke-width="3"/>
+
+  <!-- Stage 1 -->
+  <g transform="translate(44, 100)">
+    <rect x="5" y="5" width="245" height="290" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="245" height="290" rx="10" fill="#F0F4F8" stroke="#18181B" stroke-width="2.5"/>
+    <rect x="0" y="0" width="245" height="42" rx="10" fill="#1B365D"/>
+    <text x="16" y="27" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#FFFFFF">1. Raw OpenXML Extract</text>
+    <text x="16" y="72" font-family="monospace" font-size="13" font-weight="bold" fill="#1B365D">extractor_interface.py</text>
+    <text x="16" y="102" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Unzips ppt/slides/slide*.xml</text>
+    <text x="16" y="128" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Parses _rels/*.rels graph</text>
+    <text x="16" y="154" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Extracts speaker_notes</text>
+    <text x="16" y="180" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Extracts media/ diagrams</text>
+    <text x="16" y="206" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• pypdf fallback for .pdf</text>
+    <rect x="16" y="228" width="213" height="44" rx="6" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.5"/>
+    <text x="26" y="255" font-family="monospace" font-size="12" fill="#1B365D">238 slides • 277 assets</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 300 245 L 336 245" stroke="#18181B" stroke-width="3"/>
+  <polygon points="332,237 348,245 332,253" fill="#C29B38" stroke="#18181B" stroke-width="1.5"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(352, 100)">
+    <rect x="5" y="5" width="245" height="290" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="245" height="290" rx="10" fill="#FFF9E6" stroke="#18181B" stroke-width="2.5"/>
+    <rect x="0" y="0" width="245" height="42" rx="10" fill="#C05621"/>
+    <text x="16" y="27" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#FFFFFF">2. Narrative &amp; Pedagogy</text>
+    <text x="16" y="72" font-family="monospace" font-size="13" font-weight="bold" fill="#C05621">ChapterSpec Modules</text>
+    <text x="16" y="102" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Expands bullets to prose</text>
+    <text x="16" y="128" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Learning Objectives boxes</text>
+    <text x="16" y="154" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• 4 Callout variants (Concept,</text>
+    <text x="26" y="174" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">Clinical, Faculty, Practice)</text>
+    <text x="16" y="200" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Summary &amp; Review Qs</text>
+    <rect x="16" y="228" width="213" height="44" rx="6" fill="#FFFFFF" stroke="#C05621" stroke-width="1.5"/>
+    <text x="26" y="255" font-family="monospace" font-size="12" fill="#C05621">6 Chapters + Back Matter</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 608 245 L 644 245" stroke="#18181B" stroke-width="3"/>
+  <polygon points="640,237 656,245 640,253" fill="#C29B38" stroke="#18181B" stroke-width="1.5"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(660, 100)">
+    <rect x="5" y="5" width="245" height="290" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="245" height="290" rx="10" fill="#F6F0F8" stroke="#18181B" stroke-width="2.5"/>
+    <rect x="0" y="0" width="245" height="42" rx="10" fill="#5B2C6F"/>
+    <text x="16" y="27" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#FFFFFF">3. Native OMML Math</text>
+    <text x="16" y="72" font-family="monospace" font-size="13" font-weight="bold" fill="#5B2C6F">omml_math_spec.py</text>
+    <text x="16" y="102" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Tokenizes $...$ &amp; $$...$$</text>
+    <text x="16" y="128" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• latex2mathml -&gt; mathml2omml</text>
+    <text x="16" y="154" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Patches &lt;/m:groupChrPr&gt;</text>
+    <text x="16" y="180" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Injects xmlns:m namespace</text>
+    <text x="16" y="206" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Appends &lt;m:oMath&gt; to w:p</text>
+    <rect x="16" y="228" width="213" height="44" rx="6" fill="#FFFFFF" stroke="#5B2C6F" stroke-width="1.5"/>
+    <text x="26" y="255" font-family="monospace" font-size="12" fill="#5B2C6F">Editable Word Equations</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <path d="M 916 245 L 952 245" stroke="#18181B" stroke-width="3"/>
+  <polygon points="948,237 964,245 948,253" fill="#C29B38" stroke="#18181B" stroke-width="1.5"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(968, 100)">
+    <rect x="5" y="5" width="190" height="290" rx="10" fill="#18181B"/>
+    <rect x="0" y="0" width="190" height="290" rx="10" fill="#EDF7ED" stroke="#18181B" stroke-width="2.5"/>
+    <rect x="0" y="0" width="190" height="42" rx="10" fill="#276749"/>
+    <text x="14" y="27" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#FFFFFF">4. DOCX Assembly</text>
+    <text x="14" y="72" font-family="monospace" font-size="12" font-weight="bold" fill="#276749">ebook_builder_interface</text>
+    <text x="14" y="102" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Georgia 10.5pt</text>
+    <text x="14" y="128" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• PIL ≥120x80 filter</text>
+    <text x="14" y="154" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• 5.4" centered figs</text>
+    <text x="14" y="180" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• Running headers</text>
+    <text x="14" y="206" font-family="system-ui, sans-serif" font-size="13" fill="#2D3748">• WileyStyle edition</text>
+    <rect x="14" y="228" width="162" height="44" rx="6" fill="#FFFFFF" stroke="#276749" stroke-width="1.5"/>
+    <text x="22" y="255" font-family="monospace" font-size="12" fill="#276749">16.1 MB / 10.25 MB</text>
+  </g>
+
+  <!-- Footer bar -->
+  <rect x="44" y="425" width="1114" height="58" rx="8" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <text x="64" y="460" font-family="Georgia, serif" font-size="15" fill="#1B365D" font-weight="bold">Sanitized Public Contract:</text>
+  <text x="275" y="460" font-family="system-ui, sans-serif" font-size="15" fill="#2D3748">Zero raw .pptx/.docx/.pdf files • Reproducible JSON schema • Native OpenXML compliance</text>
+</svg>
